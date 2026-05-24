@@ -45,7 +45,7 @@ test("Login Page", async ({ page }) => {
 
 
 
-test.only("Register and login", async ({ page }) => {
+test("Register and login", async ({ page }) => {
 
     await page.goto("https://rahulshettyacademy.com/client/#/auth/login");
     console.log(await page.title());
