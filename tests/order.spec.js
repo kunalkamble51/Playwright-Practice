@@ -3,7 +3,7 @@ const { Loginapage } = require('./Loginapage');
 const { DynamicorderOBJ } = require('./DynamicorderOBJ');
 const dataset = require("./testdata.json");
 for (const data of dataset){
-  test(`Client Login App - ${data.dynamicorder}`, async ({ browser }) => {
+  test(`@smoke Client Login App - ${data.dynamicorder}`, async ({ browser }) => {
     const newcontext = await browser.newContext();
     const page = await newcontext.newPage();
     const dynamicorder = data.dynamicorder;

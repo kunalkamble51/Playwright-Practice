@@ -16,7 +16,7 @@ test.beforeAll( async()=>{
 
 })
 
-test("order", async ({ browser }) => {
+test("@smoke order", async ({ browser }) => {
     const newcontext = await browser.newContext();
     const page = await newcontext.newPage();
     const dynamicorder = "iphone 13 pro";
